@@ -1,4 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://timtamz-journal.vercel.app/</loc></url>
+  <url><loc>https://timtamz-journal.vercel.app/#note=network-guide</loc></url>
+  <url><loc>https://timtamz-journal.vercel.app/#note=devtools</loc></url>
+  <url><loc>https://timtamz-journal.vercel.app/#note=mint-notes</loc></url>
+  <url><loc>https://timtamz-journal.vercel.app/#note=gamatiles-testnet</loc></url>
+  <url><loc>https://timtamz-journal.vercel.app/#note=bounty-tracker</loc></url>
+  <url><loc>https://timtamz-journal.vercel.app/#note=building-with-ai</loc></url>
+  <url><loc>https://timtamz-journal.vercel.app/#note=onchain-detective</loc></url>
+  <url><loc>https://timtamz-journal.vercel.app/#note=sage-rebrand</loc></url>
 </urlset>
