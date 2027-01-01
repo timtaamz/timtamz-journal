@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/notebook.svg" width="100%" alt="Timtamz Journal">
+  <img src="./assets/notebook.svg?v=2" width="100%" alt="Timtamz Journal">
 </p>
 
 # Timtamz Journal
