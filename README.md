@@ -8,13 +8,13 @@
 
 A little corner of the internet for the ideas, experiments and observations behind Timtamz. The main website introduces the projects; the Journal opens them up as short personal field notes. It brings together the six entries from the Explore page in their original order, so a reader can revisit the motivation, the work in progress, and the details worth remembering.
 
-The Journal is a full-width, responsive notebook built with plain HTML, CSS, and JavaScript. It does not require an account, a wallet, or a backend.
+The Journal is a full-width, responsive notebook. It does not require an account, a wallet, or a backend.
 
 [**Journal**](https://timtamz-journal.vercel.app) · [**Website**](https://timtamz.vercel.app) · [**DevTools**](https://timtamz-devtools.vercel.app) · [**Network Guide**](https://timtamz-network.vercel.app) · [**Mint Notes**](https://timtamz-mint.vercel.app)
 
-[Read a note](#how-to-read-a-note) · [Notebook index](#notebook-index) · [Features](#features) · [Privacy](#privacy-and-local-storage) · [Maintenance](#maintenance)
+[1. Read a note](#1-how-to-read-a-note) · [2. Notebook index](#2-notebook-index) · [3. Features](#3-features) · [4. Privacy](#4-privacy-and-local-storage) · [7. Maintenance](#7-maintenance)
 
-## How to read a note
+## 1. How to read a note
 
 Start on the journal cover and select **Open the journal**. The featured note, **Devtools: fourteen tools in one notebook**, is also available under **On the desk**.
 
@@ -29,7 +29,7 @@ Start on the journal cover and select **Open the journal**. The featured note, *
 >
 > Completed and In progress describe the project statuses recorded in the journal. A status or date is not a promise of a future release, a reward, or a verified onchain outcome.
 
-## Notebook index
+## 2. Notebook index
 
 The six entries match the Explore order and metadata recorded in the site source. Each entry contains a short introduction, three titled passages, and a closing quote.
 
@@ -44,7 +44,7 @@ The six entries match the Explore order and metadata recorded in the site source
 
 These notes are the recorded project stories, not live synchronization with the other sites. Maintaining the Journal means updating its entries deliberately when the owner has new information.
 
-## Features
+## 3. Features
 
 | Feature | What it does |
 | :--- | :--- |
@@ -58,7 +58,7 @@ These notes are the recorded project stories, not live synchronization with the 
 | **Motion preferences** | CSS respects reduced-motion settings for animations, transitions and scrolling. |
 | **Static architecture** | The interface and content are in a single HTML document; no runtime dependencies or server-side processing are needed. |
 
-## Privacy and local storage
+## 4. Privacy and local storage
 
 The Journal uses the browser's local storage for two small preferences.
 
@@ -71,7 +71,7 @@ The Journal itself does not upload saved notes, request wallet access, require s
 
 External project links leave the Journal and are subject to the destination's own privacy practices. The site host may keep its own access logs separately from the Journal's local preferences.
 
-## Page guide
+## 5. Page guide
 
 The Journal is a single-page static website; these are interface views, not separate URL routes.
 
@@ -83,7 +83,7 @@ The Journal is a single-page static website; these are interface views, not sepa
 | Article reader | Select **Read note** | One entry with status, date, description, three sections, and a quote |
 | Reading theme | Select **Reading mode** | Light or dark palette; the preference applies across the interface |
 
-## Repository guide
+## 6. Repository guide
 
 | Path | Responsibility |
 | :--- | :--- |
@@ -92,7 +92,7 @@ The Journal is a single-page static website; these are interface views, not sepa
 | `timtamz.png` | Owner-provided character artwork referenced by the HTML, favicon and social metadata. Add the approved original asset when supplied. |
 | [README.md](./README.md) | Project overview, entry index, usage and maintenance instructions. |
 
-## Maintenance
+## 7. Maintenance
 
 ### Add an entry
 
@@ -123,7 +123,7 @@ Keep the entries in the intended Explore order. If adding a category, update the
 - Keep this README index in sync with the data; avoid introducing unsupported project claims.
 - Review the entry metadata and reader rendering before accepting changes.
 
-## More from Timtamz
+## 8. More from Timtamz
 
 | Project | Purpose |
 | :--- | :--- |
@@ -133,7 +133,7 @@ Keep the entries in the intended Explore order. If adding a category, update the
 | [Timtamz Mint Notes](https://timtamz-mint.vercel.app) | Researching mint sources, signals, and risks. |
 | [Timtamz GitHub](https://github.com/timtaamz) | Source repositories and the broader project notebook. |
 
-## Artwork and credits
+## 9. Artwork and credits
 
 The original Timtamz character artwork and animated notebook hero belong to the project owner. Preserve the provided artwork and do not substitute a new character or banner without permission.
 
