@@ -89,7 +89,7 @@ The Journal is a single-page static website; these are interface views, not sepa
 | :--- | :--- |
 | [index.html](./index.html) | All HTML markup, responsive CSS, SVG note illustrations, six-entry data array, search, filtering, bookmarks, reader and theme behavior. |
 | [assets/notebook.svg](./assets/notebook.svg) | Original animated full-width README hero. Preserve this asset. |
-| `timtamz.png` | Owner-provided character artwork referenced by the HTML, favicon and social metadata. Add the approved original asset when supplied. |
+| `assets/timtamz.png` | Owner-provided character artwork referenced by the HTML, favicon and social metadata. |
 | [README.md](./README.md) | Project overview, entry index, usage and maintenance instructions. |
 
 ## 7. Maintenance
@@ -137,6 +137,6 @@ Keep the entries in the intended Explore order. If adding a category, update the
 
 The original Timtamz character artwork and animated notebook hero belong to the project owner. Preserve the provided artwork and do not substitute a new character or banner without permission.
 
-The repository does not currently include an explicit LICENSE file. No license is claimed here.
+This project is licensed under the [MIT License](LICENSE).
 
 <sub>Timtamz · Trying things. Breaking things. Learning things.</sub>
