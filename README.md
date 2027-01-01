@@ -137,6 +137,6 @@ Keep the entries in the intended Explore order. If adding a category, update the
 
 The original Timtamz character artwork and animated notebook hero belong to the project owner. Preserve the provided artwork and do not substitute a new character or banner without permission.
 
-This project is licensed under the [MIT License](LICENSE).
+This project is licensed under the [Timtamz License](LICENSE).
 
 <sub>Timtamz · Trying things. Breaking things. Learning things.</sub>
