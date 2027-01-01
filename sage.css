@@ -1,0 +1,5 @@
+@import url("/type.css");
+:root{--sage:#47634e;--blue:#395d48;--tt-sheet:#fffdf6;--tt-leaf:#e2ead9}
+.cover .photo{background:#dce7d4;box-shadow:0 10px 24px #32270c1a}.cover .intro h1{letter-spacing:-.05em}.cover .primary{background:#3b5d46;color:white}.header .logo{gap:6px}.cover .photo img{object-fit:contain}
+:focus-visible{outline:3px solid #b87d24;outline-offset:4px}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important}}
