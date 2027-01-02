@@ -1,6 +1,7 @@
-<p align="center">
-  <img src="./assets/notebook.svg?v=2" width="100%" alt="Timtamz Journal">
-</p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/timtamz-journal.png">
+  <img src="./assets/timtamz-journal-lite.webp" width="100%" alt="Timtamz">
+</picture>
 
 # Timtamz Journal
 
