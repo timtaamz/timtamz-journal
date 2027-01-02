@@ -7,7 +7,7 @@ html{scroll-padding-top:105px}
 body[data-book]{font-family:var(--copy);-webkit-font-smoothing:antialiased}
 [data-book] :is(h1,h2,h3,.brand,.logo){font-family:var(--headline);letter-spacing:-.032em;font-weight:600}
 [data-book] :is(button,input,textarea,select){font-family:var(--copy)}
-[data-book] img[src="/timtamz.webp"]{animation:none!important;object-fit:contain;object-position:center bottom;border-radius:0;mask:none!important;-webkit-mask:none!important;filter:none;image-rendering:auto}
+[data-book] img[src="/assets/img/timtamz.webp"]{animation:none!important;object-fit:contain;object-position:center bottom;border-radius:0;mask:none!important;-webkit-mask:none!important;filter:none;image-rendering:auto}
 :is(a,button,input,summary,textarea,select):focus-visible{outline:3px solid #bd7d21;outline-offset:4px}
 [data-book] :is(header,nav) :is(button,a){text-decoration-thickness:2px;text-underline-offset:4px}
 [data-book] input:focus-visible{outline-offset:1px}
